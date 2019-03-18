@@ -32,7 +32,7 @@ As funcionalidades que o software ideal teria seriam:
 ## Features a definir
 
 - [ ] Portfolio da cantina (?? Definir)
-- [ ] Contribuição para a casa
+- [ ] Contribuição para a casa (?? Definir)
  
 
 
