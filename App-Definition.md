@@ -40,4 +40,4 @@ As funcionalidades que o software ideal teria seriam:
 
 ***
 
-### Validado com o cliente em:
+### Última validação com o cliente em:
