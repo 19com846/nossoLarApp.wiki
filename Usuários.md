@@ -6,6 +6,7 @@ Os usuários e suas definições e as regras de negócio descritas abaixo defini
 
 
 ***
+
 ### Ações
 - [ ] Pode criar um usuário
 - [ ] Pode deletar um usuário
@@ -18,9 +19,13 @@ Os usuários e suas definições e as regras de negócio descritas abaixo defini
 
 
 ***
+
 ### Ações
 
-## Aluno### Atributos
+***
+
+## Aluno
+### Atributos
 
 
 ***
