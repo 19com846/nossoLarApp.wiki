@@ -19,7 +19,10 @@ Os usuários e suas definições e as regras de negócio descritas abaixo defini
 
 ## Colaborador
 ### Atributos
-
+- [ ] Nome
+- [ ] Endereço (Opcional)
+- [ ] Telefone (Opcional)
+- [ ] E-mail (Opcional)
 
 ***
 
@@ -31,7 +34,10 @@ Os usuários e suas definições e as regras de negócio descritas abaixo defini
 
 ## Aluno
 ### Atributos
-
+- [ ] Nome
+- [ ] Endereço (Opcional)
+- [ ] Telefone (Opcional)
+- [ ] E-mail (Opcional)
 
 ***
 ### Ações
