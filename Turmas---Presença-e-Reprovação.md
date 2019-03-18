@@ -31,4 +31,4 @@ O controle de presença é fator importante e gerou grande parte da razão de ex
 
 ***
 
-### Validado com o cliente em:
+### Última validação com o cliente em:
