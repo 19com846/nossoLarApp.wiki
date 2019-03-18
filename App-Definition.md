@@ -8,6 +8,7 @@ As funcionalidades que o software ideal teria seriam:
 - [ ] Controle de presença de **alunos** nas **turmas**
 - [ ] Controle de presença pós-intervalo
 - [ ] Controle de reposição de aulas
+- [ ] Controlar as próprias presenças **(aluno)**
 - [ ] Controle de transferência de **alunos** de uma turma válida à outra
 - [ ] Gestão de presença dos **alunos** por parte de **administradores** através de **relatórios**
 - [ ] Controle de notas tiradas por **alunos** em provas.
@@ -23,6 +24,9 @@ As funcionalidades que o software ideal teria seriam:
 - [ ] Avisos/notificações sobre iminência de reprovação por falta
 - [ ] Avisos/notificações sobre falta cometida
 - [ ] Chat entre aluno e staff da Nosso Lar
+- [ ] Visualização em formato de calendário
+
+
 
 ***
 ## Features a definir
