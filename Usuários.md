@@ -16,6 +16,8 @@ Os usuários e suas definições e as regras de negócio descritas abaixo defini
 - [ ] Pode editar um usuário qualquer
 - [ ] Pode visualizar as informações de um usuário qualquer
 - [ ] Pode editar suas próprias informações
+- [ ] Pode ser aluno
+- [ ] Pode ser colaborador
 
 ## Colaborador
 ### Atributos
@@ -28,6 +30,9 @@ Os usuários e suas definições e as regras de negócio descritas abaixo defini
 
 ### Ações
 - [ ] Pode editar suas próprias informações
+- [ ] Pode ser aluno
+- [ ] Pode editar as informações de um aluno qualquer
+- [ ] Pode fazer chamada de uma aula
 
 
 ***
@@ -42,3 +47,4 @@ Os usuários e suas definições e as regras de negócio descritas abaixo defini
 ***
 ### Ações
 - [ ] Pode editar suas próprias informações
+- [ ] Pode visualizar sua presença em suas turmas
