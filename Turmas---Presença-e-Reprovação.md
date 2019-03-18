@@ -17,6 +17,7 @@ Para tanto essas turmas seguem algumas regras de negócio conforme especificado 
 
 
 ## Presença e Reprovação
+O controle de presença é fator importante e gerou grande parte da razão de existência desse projeto
 - [ ] A inadimplência da prova final do ciclo deverá contar como reprovação, se não reposta em tempo hábil
 - [ ] No sistema, uma nota baixa não é indicativo de reprovação de um ciclo
 - [ ] Um aluno pode faltar 05 vezes, sendo que na falta de número 06, caso não reposta, contabilizará como reprovação imediata do aluno.
