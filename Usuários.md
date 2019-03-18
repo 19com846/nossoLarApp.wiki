@@ -3,15 +3,18 @@ Os usuários e suas definições e as regras de negócio descritas abaixo defini
 
 ## Administrador
 ### Atributos
-
+- [ ] Nome
+- [ ] Endereço (Opcional)
+- [ ] Telefone (Opcional)
+- [ ] E-mail (Opcional)
 
 ***
 
 ### Ações
 - [ ] Pode criar um usuário
-- [ ] Pode deletar um usuário
-- [ ] Pode editar um usuário
-- [ ] Pode visualizar as informações de um usuário
+- [ ] Pode deletar um usuário qualquer
+- [ ] Pode editar um usuário qualquer
+- [ ] Pode visualizar as informações de um usuário qualquer
 - [ ] Pode editar suas próprias informações
 
 ## Colaborador
@@ -21,6 +24,8 @@ Os usuários e suas definições e as regras de negócio descritas abaixo defini
 ***
 
 ### Ações
+- [ ] Pode editar suas próprias informações
+
 
 ***
 
@@ -30,3 +35,4 @@ Os usuários e suas definições e as regras de negócio descritas abaixo defini
 
 ***
 ### Ações
+- [ ] Pode editar suas próprias informações
