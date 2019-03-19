@@ -32,6 +32,7 @@ Os usuários e suas definições e as regras de negócio descritas abaixo defini
 - [ ] Pode editar suas próprias informações
 - [ ] Pode ser aluno
 - [ ] Pode editar as informações de um aluno qualquer
+- [ ] Pode visualizar todos os alunos
 - [ ] Pode fazer chamada de uma aula
 
 
