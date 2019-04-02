@@ -193,3 +193,45 @@
     }
   ]
 }`
+
+## Mesmo exemplo acima mas agora vendo todos os colaboradores
+`
+{
+  "collaborators": [
+    {
+      "id": "1231251",
+      "name": "Fulano collaborator",
+      "email": "fulano.collaborator@gmail.com",
+      "phone": "19998765644",
+      "permissions": "collaborator"
+    },
+    {
+      "id": "1231251",
+      "name": "Fulano collaborator",
+      "email": "fulano.collaborator@gmail.com",
+      "phone": "19998765644",
+      "permissions": "collaborator"
+    },
+    {
+      "id": "1231251",
+      "name": "Fulano collaborator",
+      "email": "fulano.collaborator@gmail.com",
+      "phone": "19998765644",
+      "permissions": "collaborator"
+    },
+    {
+      "id": "1231251",
+      "name": "Fulano collaborator",
+      "email": "fulano.collaborator@gmail.com",
+      "phone": "19998765644",
+      "permissions": "collaborator"
+    },
+    {
+      "id": "1231251",
+      "name": "Fulano collaborator",
+      "email": "fulano.collaborator@gmail.com",
+      "phone": "19998765644",
+      "permissions": "collaborator"
+    }
+  ]
+}`
