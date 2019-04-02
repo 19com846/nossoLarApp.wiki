@@ -150,3 +150,46 @@
     }
   ]
 }`
+
+## Na vista de um administrador, ao clicar para ver todos os administradores, ele deve ver
+
+`
+{
+  "administrators": [
+    {
+      "id": "1231251",
+      "name": "Fulano Admin",
+      "email": "fulano.admin@gmail.com",
+      "phone": "19998765644",
+      "permissions": "admin"
+    },
+    {
+      "id": "1231251",
+      "name": "Fulano Admin",
+      "email": "fulano.admin@gmail.com",
+      "phone": "19998765644",
+      "permissions": "admin"
+    },
+    {
+      "id": "1231251",
+      "name": "Fulano Admin",
+      "email": "fulano.admin@gmail.com",
+      "phone": "19998765644",
+      "permissions": "admin"
+    },
+    {
+      "id": "1231251",
+      "name": "Fulano Admin",
+      "email": "fulano.admin@gmail.com",
+      "phone": "19998765644",
+      "permissions": "admin"
+    },
+    {
+      "id": "1231251",
+      "name": "Fulano Admin",
+      "email": "fulano.admin@gmail.com",
+      "phone": "19998765644",
+      "permissions": "admin"
+    }
+  ]
+}`
