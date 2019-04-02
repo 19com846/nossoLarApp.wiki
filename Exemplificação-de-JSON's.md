@@ -1,5 +1,15 @@
 # Editar a página para ver o json formatado bonitinho
 
+## O JSON que uma pessoa vê ao ver acessar sua tela de edição de perfil
+`
+{
+  "id": "190238019",
+  "name": "Fulano de Tal",
+  "email": "fulano.tal@gmail.com",
+  "phone": "199983776547",
+  "permission": "student"
+}
+`
 ## O json que vem para a tela chamada "turmas" deve receber uma coleção de turmas 
 
 `
