@@ -113,7 +113,7 @@
 `
 
 ## Na tela de minhas presenças em uma turma em específico, devo receber uma coleção de objetos presença
-
+`
 {
   "attendance": [
     {
@@ -149,4 +149,4 @@
       "replacementClass": true
     }
   ]
-}
+}`
