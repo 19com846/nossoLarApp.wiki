@@ -14,11 +14,11 @@
 
 `
 {
-   "classes": [
+  "classes": [
     {
       "id": "021303",
       "name": "Ciclo 01",
-      "typeOfClass": "\"Ciclo\"",
+      "typeOfClass": "Ciclo",
       "location": "Sala 7/8",
       "weekday": "segunda-feira",
       "startingWeek": "20",
@@ -28,7 +28,7 @@
       "collaborators": [
         {
           "id": "123124",
-          "name": "\"Fulano de Tal\"",
+          "name": "Fulano de Tal",
           "email": "fulano.tal@gmail.com",
           "phone": "19999091120"
         },
@@ -43,7 +43,7 @@
     {
       "id": "021303",
       "name": "Ciclo 01",
-      "typeOfClass": "\"Turma Livre\"",
+      "typeOfClass": "Turma Livre",
       "location": "Sala SSP",
       "weekday": "sabado",
       "startingWeek": "20",
@@ -53,7 +53,7 @@
       "collaborators": [
         {
           "id": "123124",
-          "name": "\"Fulano de Tal\"",
+          "name": "Fulano de Tal",
           "email": "fulano.tal@gmail.com",
           "phone": "19999091120"
         },
@@ -68,7 +68,7 @@
     {
       "id": "021303",
       "name": "Ciclo 01",
-      "typeOfClass": "\"Turma Livre\"",
+      "typeOfClass": "Turma Livre",
       "location": "Sala SSP",
       "weekday": "sexta",
       "startingWeek": "02",
@@ -78,7 +78,7 @@
       "collaborators": [
         {
           "id": "123124",
-          "name": "\"Fulano de Tal\"",
+          "name": "Fulano de Tal",
           "email": "fulano.tal@gmail.com",
           "phone": "19999091120"
         },
@@ -96,30 +96,30 @@
 ## O JSON que mostra os detalhes de uma turma deve vir como um objeto descritivo de turma:
 `
 {
-      "id": "021303",
-      "name": "Ciclo 01",
-      "typeOfClass": "\"Ciclo\"",
-      "location": "Sala 7/8",
-      "weekday": "segunda-feira",
-      "startingWeek": "20",
-      "endingWeek": "46",
-      "startTime": "22:00",
-      "endTime": "23:30",
-      "collaborators": [
-        {
-          "id": "123124",
-          "name": "\"Fulano de Tal\"",
-          "email": "fulano.tal@gmail.com",
-          "phone": "19999091120"
-        },
-        {
-          "id": "897987",
-          "name": "Sicrano",
-          "email": "sicrano.silva@hotmail.com",
-          "phone": "null"
-        }
-      ]
+  "id": "021303",
+  "name": "Ciclo 01",
+  "typeOfClass": "Ciclo",
+  "location": "Sala 7/8",
+  "weekday": "segunda-feira",
+  "startingWeek": "20",
+  "endingWeek": "46",
+  "startTime": "22:00",
+  "endTime": "23:30",
+  "collaborators": [
+    {
+      "id": "123124",
+      "name": "Fulano de Tal",
+      "email": "fulano.tal@gmail.com",
+      "phone": "19999091120"
+    },
+    {
+      "id": "897987",
+      "name": "Sicrano",
+      "email": "sicrano.silva@hotmail.com",
+      "phone": "null"
     }
+  ]
+}
 `
 
 ## Na tela de minhas presenças em uma turma em específico, devo receber uma coleção de objetos presença
