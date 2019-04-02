@@ -2,7 +2,7 @@ O json que vem para a tela chamada "turmas" deve receber uma coleção de turmas
 
 `
 {
-  "classes": [
+   "classes": [
     {
       "id": "021303",
       "name": "Ciclo 01",
