@@ -235,3 +235,39 @@
     }
   ]
 }`
+
+## Mesma coisa dos dois acima mas para alunos
+
+`
+{
+  "students": [
+    {
+      "id": "9871312AB",
+      "name": "Beltrano Coelho",
+      "email": "null",
+      "phone": "null",
+      "permission": "student"
+    },
+    {
+      "id": "9871312AB",
+      "name": "Beltrano Coelho",
+      "email": "coelho.beltrano@ig.com.br",
+      "phone": "19837584733",
+      "permission": "student"
+    },
+    {
+      "id": "9871312AB",
+      "name": "Beltrano Coelho",
+      "email": "coelho.beltrano@ig.com.br",
+      "phone": "198375222733",
+      "permission": "student"
+    },
+    {
+      "id": "9871312AB",
+      "name": "Beltrano Coelho",
+      "email": "coelho.beltrano@ig.com.br",
+      "phone": "19837584733",
+      "permission": "student"
+    }
+  ]
+}`
