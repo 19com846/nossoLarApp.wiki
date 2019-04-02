@@ -1,4 +1,6 @@
-O json que vem para a tela chamada "turmas" deve receber uma coleção de turmas 
+# Editar a página para ver o json formatado bonitinho
+
+## O json que vem para a tela chamada "turmas" deve receber uma coleção de turmas 
 
 `
 {
@@ -81,7 +83,7 @@ O json que vem para a tela chamada "turmas" deve receber uma coleção de turmas
   ]
 }
 `
-# O JSON que mostra os detalhes de uma turma deve vir como um objeto descritivo de turma:
+## O JSON que mostra os detalhes de uma turma deve vir como um objeto descritivo de turma:
 `
 {
       "id": "021303",
@@ -109,3 +111,42 @@ O json que vem para a tela chamada "turmas" deve receber uma coleção de turmas
       ]
     }
 `
+
+## Na tela de minhas presenças em uma turma em específico, devo receber uma coleção de objetos presença
+
+{
+  "attendance": [
+    {
+      "id": "123125",
+      "classId": "123897",
+      "weekNumber": "02",
+      "weekday": "segunda",
+      "fullpresence": true,
+      "replacementClass": true
+    },
+    {
+      "id": "123125",
+      "classId": "123897",
+      "weekNumber": "03",
+      "weekday": "terça",
+      "fullpresence": true,
+      "replacementClass": false
+    },
+    {
+      "id": "123125",
+      "classId": "123897",
+      "weekNumber": "04",
+      "weekday": "terça",
+      "fullpresence": true,
+      "replacementClass": false
+    },
+    {
+      "id": "123125",
+      "classId": "123897",
+      "weekNumber": "05",
+      "weekday": "quarta",
+      "fullpresence": true,
+      "replacementClass": true
+    }
+  ]
+}
