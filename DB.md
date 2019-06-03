@@ -1,18 +1,36 @@
 # Turma:
 
-* 1 Turma tem um Nome
-* 1 Turma tem uma Sala
-* 1 Turma tem uma Lista de Alunos
-* 1 Turma é gerenciada por uma Lista de Colaboradores (Dirigente)
-* 1 Turma tem um horário
-* 1 Turma tem uma duração de x Semanas
-* 1 Turma tem um startDate e endDate
-* 1 Turma tem uma relação de presença e aluno
-* tem um campo pra definir se está em andamento ou se já se concluiu
+* Nome
+* Sala
+* Lista de Alunos
+* Lista de Colaboradores (Dirigente)
+* Horário
+* Duração
+* Data início e fim
+* Presença e aluno
+* Status
 
-# Ciclo
-* Além dos itens da Turma, tem um limite de faltas
+# Inscrição:
+* Aluno
+* Turma
+* Status inscrição
+* Horário
+* Concluido
+* Ativo
 
+# Lição
+* Turma
+* Data
+
+# Inscrição
+* Estudante (pessoa)
+* Lição
+* Presença
+
+# Transferência
+* Inscrição
+* Status
+* Turma
 
 # Aluno
 * Tem um campo Nome
@@ -24,3 +42,4 @@
 
 # Colaborador
 * Tem uma relação da lista de turmas que gerencia / gerenciou
+
