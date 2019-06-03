@@ -1,4 +1,4 @@
-![(https://drive.google.com/open?id=1VBLvyKnXvP_JFmsjbgQmzbuyBxYVEpwm)]
+![[https://drive.google.com/open?id=1VBLvyKnXvP_JFmsjbgQmzbuyBxYVEpwm]]
 # Turma:
 
 * Nome
