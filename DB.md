@@ -1,3 +1,5 @@
+![](file:///home/gomes/%C3%81rea%20de%20Trabalho/FACAMP/09%C2%BA%20Semestre/T%C3%B3picos%20para%20forma%C3%A7%C3%A3o%20profissional%20II/Relacionamento.png)
+
 # Turma:
 
 * Nome
