@@ -1,4 +1,3 @@
-[[https://drive.google.com/open?id=1VBLvyKnXvP_JFmsjbgQmzbuyBxYVEpwm]]
 # Turma:
 
 * Nome
@@ -44,3 +43,5 @@
 # Colaborador
 * Tem uma relação da lista de turmas que gerencia / gerenciou
 
+## Relacionamento entre as tabelas
+[[https://drive.google.com/open?id=1VBLvyKnXvP_JFmsjbgQmzbuyBxYVEpwm]]
